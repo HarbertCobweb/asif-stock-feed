@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <items>
-  <updatedAt>2026-12-24T19:02:05.232Z</updatedAt>
-  <updatedAtEastern>Dec 24, 2026, 2:02:05 PM EST</updatedAtEastern>
+  <updatedAt>2026-12-24T19:12:05.222Z</updatedAt>
+  <updatedAtEastern>Dec 24, 2026, 2:12:05 PM EST</updatedAtEastern>
   <source>Twelve Data — Quote</source>
   <mode>near-real-time</mode>
   <count>17</count>
@@ -12,12 +12,12 @@
     <name>Amazon</name>
     <sector>Consumer Discretionary</sector>
     <image>https://harbert.auburn.edu/binaries/images/centers/investment-center/amzn.png</image>
-    <price>274.31</price>
+    <price>274.20999</price>
     <open>274.82999</open>
-    <previousClose>273.20001</previousClose>
-    <volume>10866693</volume>
-    <change>1.10999</change>
-    <changePct>0.40629037</changePct>
+    <previousClose>273.23999</previousClose>
+    <volume>13888584</volume>
+    <change>0.97000122</change>
+    <changePct>0.35499973</changePct>
     <quoteDate>2026-12-24</quoteDate>
     <quoteTimestamp>2026-12-24T14:30:00.000Z</quoteTimestamp>
   </item>
@@ -40,12 +40,12 @@
     <name>Costco Wholesale</name>
     <sector>Consumer Staples</sector>
     <image>https://harbert.auburn.edu/binaries/images/centers/investment-center/cost.png</image>
-    <price>1052.38</price>
+    <price>1051.81006</price>
     <open>1050.33997</open>
-    <previousClose>1046.81995</previousClose>
-    <volume>503464</volume>
-    <change>5.56006</change>
-    <changePct>0.53113801</changePct>
+    <previousClose>1046.56995</previousClose>
+    <volume>756335</volume>
+    <change>5.24011</change>
+    <changePct>0.50069394</changePct>
     <quoteDate>2026-12-24</quoteDate>
     <quoteTimestamp>2026-12-24T14:30:00.000Z</quoteTimestamp>
   </item>
@@ -96,12 +96,12 @@
     <name>Linde</name>
     <sector>Materials</sector>
     <image>https://harbert.auburn.edu/binaries/images/centers/investment-center/lin.png</image>
-    <price>508.70001</price>
-    <open>504.81</open>
-    <previousClose>504.89999</previousClose>
-    <volume>308441</volume>
-    <change>3.80002</change>
-    <changePct>0.75262792</changePct>
+    <price>508.25</price>
+    <open>504.70999</open>
+    <previousClose>504.70001</previousClose>
+    <volume>598019</volume>
+    <change>3.54999</change>
+    <changePct>0.70338572</changePct>
     <quoteDate>2026-12-24</quoteDate>
     <quoteTimestamp>2026-12-24T14:30:00.000Z</quoteTimestamp>
   </item>

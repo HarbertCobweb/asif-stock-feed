@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <items>
-  <updatedAt>2026-12-30T21:07:05.217Z</updatedAt>
-  <updatedAtEastern>Dec 30, 2026, 4:07:05 PM EST</updatedAtEastern>
+  <updatedAt>2026-12-31T14:32:05.222Z</updatedAt>
+  <updatedAtEastern>Dec 31, 2026, 9:32:05 AM EST</updatedAtEastern>
   <source>Twelve Data — Quote</source>
   <mode>near-real-time</mode>
   <count>17</count>
@@ -12,12 +12,12 @@
     <name>Amazon</name>
     <sector>Consumer Discretionary</sector>
     <image>https://harbert.auburn.edu/binaries/images/centers/investment-center/amzn.png</image>
-    <price>271.7</price>
-    <open>274.31</open>
+    <price>271.84</price>
+    <open>274.48001</open>
     <previousClose>273.98999</previousClose>
-    <volume>775740</volume>
-    <change>-2.28999</change>
-    <changePct>-0.83579339</changePct>
+    <volume>25236700</volume>
+    <change>-2.14999</change>
+    <changePct>-0.78469797</changePct>
     <quoteDate>2026-12-30</quoteDate>
     <quoteTimestamp>2026-12-30T14:30:00.000Z</quoteTimestamp>
   </item>
@@ -27,11 +27,11 @@
     <sector>Materials</sector>
     <image>https://harbert.auburn.edu/binaries/images/centers/investment-center/gold.png</image>
     <price>34.52</price>
-    <open>35.15</open>
+    <open>35.060001</open>
     <previousClose>35.0099983</previousClose>
-    <volume>756255</volume>
-    <change>-0.48999832</change>
-    <changePct>-1.3996</changePct>
+    <volume>7565500</volume>
+    <change>-0.48999786</change>
+    <changePct>-1.39959</changePct>
     <quoteDate>2026-12-30</quoteDate>
     <quoteTimestamp>2026-12-30T14:30:00.000Z</quoteTimestamp>
   </item>
@@ -40,12 +40,12 @@
     <name>Costco Wholesale</name>
     <sector>Consumer Staples</sector>
     <image>https://harbert.auburn.edu/binaries/images/centers/investment-center/cost.png</image>
-    <price>1053.87</price>
-    <open>1054.05</open>
+    <price>1053.82996</price>
+    <open>1054.079956</open>
     <previousClose>1056.82996</previousClose>
-    <volume>40628</volume>
-    <change>-2.95996</change>
-    <changePct>-0.28007874</changePct>
+    <volume>1378000</volume>
+    <change>-3</change>
+    <changePct>-0.28386781</changePct>
     <quoteDate>2026-12-30</quoteDate>
     <quoteTimestamp>2026-12-30T14:30:00.000Z</quoteTimestamp>
   </item>
@@ -54,12 +54,12 @@
     <name>Deere &amp; Company</name>
     <sector>Industrials</sector>
     <image>https://harbert.auburn.edu/binaries/images/centers/investment-center/de.png</image>
-    <price>628</price>
-    <open>634.01</open>
+    <price>627.67999</price>
+    <open>633.57001</open>
     <previousClose>636.10999</previousClose>
-    <volume>32337</volume>
-    <change>-8.10999</change>
-    <changePct>-1.27493</changePct>
+    <volume>622000</volume>
+    <change>-8.42999</change>
+    <changePct>-1.32524</changePct>
     <quoteDate>2026-12-30</quoteDate>
     <quoteTimestamp>2026-12-30T14:30:00.000Z</quoteTimestamp>
   </item>
@@ -68,12 +68,12 @@
     <name>Eli Lilly</name>
     <sector>Health Care</sector>
     <image>https://harbert.auburn.edu/binaries/images/centers/investment-center/lly.png</image>
-    <price>1339.755</price>
-    <open>1348</open>
+    <price>1339.25</price>
+    <open>1347.93994</open>
     <previousClose>1350.39001</previousClose>
-    <volume>41651</volume>
-    <change>-10.63501</change>
-    <changePct>-0.78755134</changePct>
+    <volume>1357900</volume>
+    <change>-11.14001</change>
+    <changePct>-0.82494794</changePct>
     <quoteDate>2026-12-30</quoteDate>
     <quoteTimestamp>2026-12-30T14:30:00.000Z</quoteTimestamp>
   </item>
@@ -82,12 +82,12 @@
     <name>EQT Corporation</name>
     <sector>Energy</sector>
     <image>https://harbert.auburn.edu/binaries/images/centers/investment-center/eqt.png</image>
-    <price>47.045</price>
-    <open>47.45</open>
+    <price>47.060001</price>
+    <open>47.43</open>
     <previousClose>47.68</previousClose>
-    <volume>718348</volume>
-    <change>-0.63500031</change>
-    <changePct>-1.3318</changePct>
+    <volume>7897200</volume>
+    <change>-0.61999893</change>
+    <changePct>-1.30033</changePct>
     <quoteDate>2026-12-30</quoteDate>
     <quoteTimestamp>2026-12-30T14:30:00.000Z</quoteTimestamp>
   </item>
@@ -96,12 +96,12 @@
     <name>Linde</name>
     <sector>Materials</sector>
     <image>https://harbert.auburn.edu/binaries/images/centers/investment-center/lin.png</image>
-    <price>506.37</price>
-    <open>511.48</open>
+    <price>506.26999</price>
+    <open>510.98999</open>
     <previousClose>511.95999</previousClose>
-    <volume>48600</volume>
-    <change>-5.58999</change>
-    <changePct>-1.091881</changePct>
+    <volume>1017000</volume>
+    <change>-5.69</change>
+    <changePct>-1.11142</changePct>
     <quoteDate>2026-12-30</quoteDate>
     <quoteTimestamp>2026-12-30T14:30:00.000Z</quoteTimestamp>
   </item>
@@ -110,12 +110,12 @@
     <name>Microsoft</name>
     <sector>Information Technology</sector>
     <image>https://harbert.auburn.edu/binaries/images/centers/investment-center/msft.png</image>
-    <price>461.92</price>
-    <open>460.32</open>
+    <price>462.17001</price>
+    <open>460.44</open>
     <previousClose>461.84</previousClose>
-    <volume>443088</volume>
-    <change>0.080003662</change>
-    <changePct>0.017322809</changePct>
+    <volume>15191500</volume>
+    <change>0.33001709</change>
+    <changePct>0.071457018</changePct>
     <quoteDate>2026-12-30</quoteDate>
     <quoteTimestamp>2026-12-30T14:30:00.000Z</quoteTimestamp>
   </item>
@@ -124,12 +124,12 @@
     <name>Oracle</name>
     <sector>Information Technology</sector>
     <image>https://harbert.auburn.edu/binaries/images/centers/investment-center/orcl.png</image>
-    <price>113.39</price>
-    <open>115.93</open>
+    <price>113.42</price>
+    <open>115.98</open>
     <previousClose>115.26</previousClose>
-    <volume>488884</volume>
-    <change>-1.87</change>
-    <changePct>-1.62242</changePct>
+    <volume>23641400</volume>
+    <change>-1.84</change>
+    <changePct>-1.59639</changePct>
     <quoteDate>2026-12-30</quoteDate>
     <quoteTimestamp>2026-12-30T14:30:00.000Z</quoteTimestamp>
   </item>
@@ -138,12 +138,12 @@
     <name>Sprott Physical Gold Trust</name>
     <sector>Precious Metals Fund</sector>
     <image>https://harbert.auburn.edu/binaries/images/centers/investment-center/phys.png</image>
-    <price>26.535</price>
-    <open>26.685</open>
+    <price>26.53</price>
+    <open>26.67</open>
     <previousClose>26.67</previousClose>
-    <volume>3300661</volume>
-    <change>-0.13500023</change>
-    <changePct>-0.50618758</changePct>
+    <volume>3479223</volume>
+    <change>-0.13999939</change>
+    <changePct>-0.52493209</changePct>
     <quoteDate>2026-12-30</quoteDate>
     <quoteTimestamp>2026-12-30T14:30:00.000Z</quoteTimestamp>
   </item>
@@ -152,12 +152,12 @@
     <name>Sprott Physical Silver Trust</name>
     <sector>Precious Metals Fund</sector>
     <image>https://harbert.auburn.edu/binaries/images/centers/investment-center/pslv.png</image>
-    <price>12.93</price>
-    <open>13.22</open>
+    <price>12.92</price>
+    <open>13.24</open>
     <previousClose>13.21</previousClose>
-    <volume>6737402</volume>
-    <change>-0.27999973</change>
-    <changePct>-2.1196</changePct>
+    <volume>6893460</volume>
+    <change>-0.28999996</change>
+    <changePct>-2.19531</changePct>
     <quoteDate>2026-12-30</quoteDate>
     <quoteTimestamp>2026-12-30T14:30:00.000Z</quoteTimestamp>
   </item>
@@ -166,12 +166,12 @@
     <name>Waste Management</name>
     <sector>Industrials</sector>
     <image>https://harbert.auburn.edu/binaries/images/centers/investment-center/wm.png</image>
-    <price>240.85</price>
-    <open>244.99</open>
+    <price>240.8</price>
+    <open>242.73</open>
     <previousClose>243.42</previousClose>
-    <volume>46153</volume>
-    <change>-2.57</change>
-    <changePct>-1.055788</changePct>
+    <volume>978100</volume>
+    <change>-2.62</change>
+    <changePct>-1.076327</changePct>
     <quoteDate>2026-12-30</quoteDate>
     <quoteTimestamp>2026-12-30T14:30:00.000Z</quoteTimestamp>
   </item>
@@ -181,11 +181,11 @@
     <sector>Industrials</sector>
     <image>https://harbert.auburn.edu/binaries/images/centers/investment-center/uber.png</image>
     <price>58.27</price>
-    <open>59.01</open>
+    <open>59</open>
     <previousClose>58.86</previousClose>
-    <volume>840353</volume>
-    <change>-0.59000061</change>
-    <changePct>-1.0023796</changePct>
+    <volume>22411900</volume>
+    <change>-0.59000015</change>
+    <changePct>-1.0023788</changePct>
     <quoteDate>2026-12-30</quoteDate>
     <quoteTimestamp>2026-12-30T14:30:00.000Z</quoteTimestamp>
   </item>
@@ -194,12 +194,12 @@
     <name>Sprott Junior Gold Miners ETF</name>
     <sector>Precious Metals Fund</sector>
     <image>https://harbert.auburn.edu/binaries/images/centers/investment-center/sgdj.png</image>
-    <price>69.69</price>
-    <open>71.3</open>
+    <price>69.82</price>
+    <open>70.81</open>
     <previousClose>71.042</previousClose>
-    <volume>1695</volume>
-    <change>-1.352</change>
-    <changePct>-1.9031</changePct>
+    <volume>50500</volume>
+    <change>-1.222</change>
+    <changePct>-1.72011</changePct>
     <quoteDate>2026-12-30</quoteDate>
     <quoteTimestamp>2026-12-30T14:30:00.000Z</quoteTimestamp>
   </item>
@@ -208,12 +208,12 @@
     <name>Broadcom</name>
     <sector>Information Technology</sector>
     <image>https://harbert.auburn.edu/binaries/images/centers/investment-center/avgo.png</image>
-    <price>393.55</price>
-    <open>399.81</open>
+    <price>393.69</price>
+    <open>399.75</open>
     <previousClose>397.98001</previousClose>
-    <volume>651550</volume>
-    <change>-4.43001</change>
-    <changePct>-1.11312</changePct>
+    <volume>16396400</volume>
+    <change>-4.29001</change>
+    <changePct>-1.077946</changePct>
     <quoteDate>2026-12-30</quoteDate>
     <quoteTimestamp>2026-12-30T14:30:00.000Z</quoteTimestamp>
   </item>
@@ -222,12 +222,12 @@
     <name>HCA Healthcare</name>
     <sector>Health Care</sector>
     <image>https://harbert.auburn.edu/binaries/images/centers/investment-center/hca.png</image>
-    <price>512.32</price>
-    <open>512.08</open>
+    <price>512.19</price>
+    <open>512.15997</open>
     <previousClose>512.33002</previousClose>
-    <volume>36800</volume>
-    <change>-0.01001709</change>
-    <changePct>-0.0019552026</changePct>
+    <volume>488400</volume>
+    <change>-0.14001465</change>
+    <changePct>-0.027328996</changePct>
     <quoteDate>2026-12-30</quoteDate>
     <quoteTimestamp>2026-12-30T14:30:00.000Z</quoteTimestamp>
   </item>
@@ -236,13 +236,13 @@
     <name>PepsiCo</name>
     <sector>Consumer Staples</sector>
     <image>https://harbert.auburn.edu/binaries/images/centers/investment-center/pep.png</image>
-    <price>138.785</price>
-    <open>141.36</open>
-    <previousClose>141.85001</previousClose>
-    <volume>359981</volume>
-    <change>-3.065006</change>
-    <changePct>-2.16074</changePct>
-    <quoteDate>2026-12-30</quoteDate>
-    <quoteTimestamp>2026-12-30T14:30:00.000Z</quoteTimestamp>
+    <price>138.75</price>
+    <open>138.86</open>
+    <previousClose>138.78</previousClose>
+    <volume>410</volume>
+    <change>-0.029998779</change>
+    <changePct>-0.021616068</changePct>
+    <quoteDate>2026-12-31</quoteDate>
+    <quoteTimestamp>2026-12-31T14:30:00.000Z</quoteTimestamp>
   </item>
 </items>
